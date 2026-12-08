@@ -2,7 +2,7 @@
 
 ### What does the plugin cost?
 
-The plugin is free and open source (MIT). Delivered rows are charged from your prepaid OpenData Best wallet, $0.005 per row by default.
+The plugin is free and open source (MIT). Delivered rows are charged from your prepaid OpenData Shop wallet, $0.005 per row by default.
 
 ### Does saving the API key cost anything?
 
